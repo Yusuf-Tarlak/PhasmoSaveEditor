@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# PyInstaller build output
+build/
+dist/
+*.spec
+
+# Save backups / local save files (never commit personal saves!)
+_yedekler/
+*.bak
+SaveFile.txt
