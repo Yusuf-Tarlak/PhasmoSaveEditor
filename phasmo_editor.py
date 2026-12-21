@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Phasmophobia Save Editor / Kayit Duzenleyici
+Phasmophobia Save Editor / Kayıt Düzenleyici
 --------------------------------------------
 Decrypts SaveFile.txt, lets you edit level / prestige / money / experience,
 takes a safe backup, then re-encrypts and writes it back.
@@ -50,36 +50,36 @@ FIELD_KEYS = ["NewLevel", "Prestige", "PlayersMoney", "Experience"]
 # ----------------- Translations -----------------
 STRINGS = {
     "tr": {
-        "title": "Phasmophobia Kayit Duzenleyici",
-        "save_file": "Kayit dosyasi:",
-        "browse": "Sec...",
-        "load": "1) Yukle / Coz",
-        "values": "Degerler",
+        "title": "Phasmophobia Kayıt Düzenleyici",
+        "save_file": "Kayıt dosyası:",
+        "browse": "Seç...",
+        "load": "1) Yükle / Çöz",
+        "values": "Değerler",
         "NewLevel": "Seviye",
         "Prestige": "Prestij",
         "PlayersMoney": "Para",
-        "Experience": "Tecrube",
+        "Experience": "Tecrübe",
         "save": "2) Kaydet (yedek alarak yaz)",
-        "ready": "Hazir. Once 'Yukle / Coz' butonuna bas.",
+        "ready": "Hazır. Önce 'Yükle / Çöz' butonuna bas.",
         "lang": "Dil:",
-        "loaded": "Cozuldu. Degerler yuklendi. Duzenleyip 'Kaydet'e bas.",
+        "loaded": "Çözüldü. Değerler yüklendi. Düzenleyip 'Kaydet'e bas.",
         "err": "Hata",
-        "not_found": "Dosya bulunamadi:\n",
-        "decrypt_err": "Cozme hatasi",
-        "load_first_t": "Once yukle",
-        "load_first_m": "Once 'Yukle / Coz' yapmalisin.",
-        "game_open_t": "Oyun acik",
-        "game_open_m": "Phasmophobia acik! Oyun kapaninca kendi kaydini yazar ve\ndegisiklik silinir. Once oyunu kapat.",
-        "int_only": "Degerler tam sayi olmali.",
-        "backup_fail_t": "Yedek alinamadi",
-        "backup_fail_m": "Yedek alinamadi (%s).\nYine de yaz?",
-        "write_err": "Yazma hatasi",
-        "success_log": "BASARILI! Yeni degerler yazildi ve dogrulandi. Yedek: _yedekler klasoru.",
+        "not_found": "Dosya bulunamadı:\n",
+        "decrypt_err": "Çözme hatası",
+        "load_first_t": "Önce yükle",
+        "load_first_m": "Önce 'Yükle / Çöz' yapmalısın.",
+        "game_open_t": "Oyun açık",
+        "game_open_m": "Phasmophobia açık! Oyun kapanınca kendi kaydını yazar ve\ndeğişiklik silinir. Önce oyunu kapat.",
+        "int_only": "Değerler tam sayı olmalı.",
+        "backup_fail_t": "Yedek alınamadı",
+        "backup_fail_m": "Yedek alınamadı (%s).\nYine de yaz?",
+        "write_err": "Yazma hatası",
+        "success_log": "BAŞARILI! Yeni değerler yazıldı ve doğrulandı. Yedek: _yedekler klasörü.",
         "success_t": "Tamam",
-        "success_m": "Kayit guncellendi ve dogrulandi!\nOyunu acip kontrol et.",
-        "verify_warn": "UYARI: Yazildi ama dogrulama tam eslesmedi.",
-        "pick_title": "SaveFile.txt sec",
-        "filetypes": [("Kayit dosyasi", "*.txt"), ("Tum dosyalar", "*.*")],
+        "success_m": "Kayıt güncellendi ve doğrulandı!\nOyunu açıp kontrol et.",
+        "verify_warn": "UYARI: Yazıldı ama doğrulama tam eşleşmedi.",
+        "pick_title": "SaveFile.txt seç",
+        "filetypes": [("Kayıt dosyası", "*.txt"), ("Tüm dosyalar", "*.*")],
     },
     "en": {
         "title": "Phasmophobia Save Editor",
@@ -230,7 +230,7 @@ class App(tk.Tk):
         self.btn_save = ttk.Button(self, command=self.save)
         self.btn_save.pack(fill="x", padx=10, pady=6)
 
-        self.log = tk.Text(self, height=8, state="disabled", bg="#111", fg="#ddd")
+        self.log = tk.Text(self, height=8, state="disabled", bg="#111", fg="#ddd", wrap="word")
         self.log.pack(fill="both", expand=True, padx=10, pady=(4, 10))
 
         self.geometry("560x470")
